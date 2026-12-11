@@ -15,4 +15,5 @@ export const mutualSites: MutualSite[] = [
   { name: "ななしぃ", url: "https://nanasi-rasi.net/" },
   { name: "やーはり", url: "https://ya-hari.skyia.jp/" },
   { name: "丼猫", url: "https://donneko.net/" },
+  { name: "imoutoid", url: "https://www.imoutoid.net/" },
 ];
